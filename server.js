@@ -8,6 +8,7 @@ import campaignRoutes from './routes/campaigns.js';
 import reviewRoutes from './routes/reviews.js';
 import commonRoutes from './routes/common.js';
 import masterDataRoutes from './routes/masterData.js';
+import uploadRoutes from './routes/upload.js';
 import { cleanupExpiredOTPs } from './utils/otpService.js';
 import pool from './config/database.js';
 
@@ -30,6 +31,8 @@ app.use('/api/campaigns', campaignRoutes);
 app.use('/api/reviews', reviewRoutes);
 app.use('/api/common', commonRoutes);
 app.use('/api/master', masterDataRoutes);
+app.use('/api/upload', uploadRoutes);
+
 
 // Health check endpoint
 app.get('/api/health', (req, res) => {
